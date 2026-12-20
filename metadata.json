@@ -1,0 +1,6 @@
+{
+  "name": "FolioDraft — Professional Resume Builder",
+  "description": "Build professional, ATS-friendly resumes and CVs with 25 distinct templates, real-time A4 preview, deep customization, and high-quality PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
