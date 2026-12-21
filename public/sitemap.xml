@@ -1,28 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>/</loc>
+    <loc>https://ais-pre-znwvnkuogidtviysd7xekv-150772164435.asia-southeast1.run.app/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>/?view=templates</loc>
+    <loc>https://ais-pre-znwvnkuogidtviysd7xekv-150772164435.asia-southeast1.run.app/?view=templates</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>/?view=faq</loc>
+    <loc>https://ais-pre-znwvnkuogidtviysd7xekv-150772164435.asia-southeast1.run.app/?view=faq</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>/?view=guides</loc>
-    <changefreq>monthly</changefreq>
+    <loc>https://ais-pre-znwvnkuogidtviysd7xekv-150772164435.asia-southeast1.run.app/?view=guides</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>/?view=editor</loc>
+    <loc>https://ais-pre-znwvnkuogidtviysd7xekv-150772164435.asia-southeast1.run.app/?view=guides&amp;guide=resume-vs-cv-guide</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ais-pre-znwvnkuogidtviysd7xekv-150772164435.asia-southeast1.run.app/?view=guides&amp;guide=ats-friendly-ai-screening-guide</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ais-pre-znwvnkuogidtviysd7xekv-150772164435.asia-southeast1.run.app/?view=guides&amp;guide=ai-bullet-points-guide</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ais-pre-znwvnkuogidtviysd7xekv-150772164435.asia-southeast1.run.app/?view=guides&amp;guide=a4-fresher-indian-cv-checklist</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ais-pre-znwvnkuogidtviysd7xekv-150772164435.asia-southeast1.run.app/?view=editor</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
